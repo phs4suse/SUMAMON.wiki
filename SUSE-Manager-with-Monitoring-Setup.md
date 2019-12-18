@@ -48,8 +48,8 @@ SUSE Manager/Uyuni Server must be restarted after these changes.
 `spacewalk-service restart`
 
 ## Grafana Setup
-`zypper in grafana`
-`systemctl enable --now grafana-server`
+* `zypper in grafana`
+* `systemctl enable --now grafana-server`
 
 The Grafana interface should now be available at `http://FQDN-monitoring-server:3000`
 
@@ -60,7 +60,7 @@ Under `Settings`:
 
 `Name` set this to `FQDN of the monitoring server`
 
-`HTTP` -> `URL` set this to `http://FQDN:9090`
+`HTTP` > `URL` set this to `http://FQDN:9090`
 
 Everything else can be left to the defaults.
 
