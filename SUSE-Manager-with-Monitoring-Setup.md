@@ -40,8 +40,7 @@ prometheus_monitoring_enabled = true `
   
 `/etc/sysconfig/tomcat` append the following (no line breaks): 
 
-`-Dcom.sun.management.jmxremote.port=3333 -Dcom.sun.management.jm 
-xremote.ssl=false -Dcom.sun.management.jmxremote.authenticate=false `
+`-Dcom.sun.management.jmxremote.port=3333 -Dcom.sun.management.jmxremote.ssl=false -Dcom.sun.management.jmxremote.authenticate=false `
  
 The changes are the same except for the port number.  Taskomatic on port 3334, Tomcat on port 3333 
 
