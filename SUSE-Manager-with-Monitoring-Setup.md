@@ -58,9 +58,17 @@ At this point a new `Datasource` will need to be configured
 Under `Settings`:
 `Name` set this to `FQDN of the monitoring server`
 `HTTP` -> `URL` set this to `http://FQDN:9090`
-Everything else can be left to the defaults
+
+Everything else can be left to the defaults.
+
 Click `Save & Test` and cross your fingers ... two green boxes will pop up -- `Data source is working` and 
 `Datasource updated`
+
+Now from the left menu select `Dashboards` -> `Manage`
+Now select `Import`
+Now select `Upload .json File` and upload the `SUSE Manager Server 4-dashboard_template.json` available in this project.
+Click `Import`
+
 
 
 
