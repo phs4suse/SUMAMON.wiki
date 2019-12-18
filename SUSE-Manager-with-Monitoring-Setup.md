@@ -6,12 +6,9 @@ To start, read -- [Official Doc](https://documentation.suse.com/external-tree/en
 
 The monitoring server needs an updated package: 
 
-wget --no-check-certificate https://psuma.geeko.land/pub/golang-github-prometheus-prometheus-2.11.1-4.1.x86_64.rpm 
+`wget --no-check-certificate https://psuma.geeko.land/pub/golang-github-prometheus-prometheus-2.11.1-4.1.x86_64.rpm`
 
 `zypper in golang-github-prometheus-prometheus`
-`systemctl enable --now prometheus`
-
-The Prometheus interface should now be avialable at `http://FQDN-montioring-server:9090`
 
 In this project there is a sample salt state that can push the following files:
 * alertmanager.yml
@@ -20,10 +17,50 @@ In this project there is a sample salt state that can push the following files:
 These files are required in `/etc/prometheus/` 
 Edit prometheus.yml to fit your environment
 
+`systemctl enable --now prometheus`
+
+The Prometheus interface should now be avialable at `http://FQDN-montioring-server:9090/targets`
+### If you see an error for `http://FQDN:9800/metrics` being `DOWN` edit the following files.
+
+1. Missing setting in rhn.conf, which is required to have SUSE Manager exposing taskomatic internals in port 9800. 
+- Can be solved by adding `prometheus_monitoring_enabled = true` to /etc/rhn/rhn.conf 
+ 
+2. Missing JMX metrics. 
+
+`/etc/rhn/taskomatic` add the following (no line breaks): 
+
+`JAVA_OPTS="-Dcom.sun.management.jmxremote.port=3334 -Dcom.sun.management.jmxremote.ssl=false -Dcom.sun.management.jmxremote.authenticate=false" `
+  
+`/etc/sysconfig/tomcat` append the following (no line breaks): 
+
+`-Dcom.sun.management.jmxremote.port=3333 -Dcom.sun.management.jm 
+xremote.ssl=false -Dcom.sun.management.jmxremote.authenticate=false `
+ 
+The changes are the same except for the port number.  Taskomatic on port 3334, Tomcat on port 3333 
+
+To fix the Taskomatic export: 
+
+`/etc/rhn/rhn.conf` add the following 
+
+`# Added to enable exposing Taskomatic internals on port 9800, per Joao Cavalheiro  
+prometheus_monitoring_enabled = true `
+
+
+
 ## Grafana Setup
 `zypper in grafana`
 `systemctl enable --now grafana-server`
 
 The Grafana interface should now be available at `http://FQDN-monitoring-server:3000`
+
+At this point a new `Datasource` will need to be configured
+`http://FQDN:3000/datasources` - Select `Prometheus`
+Under `Settings`:
+`Name` set this to `FQDN of the monitoring server`
+`HTTP` -> `URL` set this to `http://FQDN:9090`
+Everything else can be left to the defaults
+Click `Save & Test` and cross your fingers ... two green boxes will pop up -- `Data source is working` and 
+`Datasource updated`
+
 
 
