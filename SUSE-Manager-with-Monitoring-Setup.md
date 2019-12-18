@@ -64,9 +64,15 @@ Everything else can be left to the defaults.
 Click `Save & Test` and cross your fingers ... two green boxes will pop up -- `Data source is working` and 
 `Datasource updated`
 
+In this project are two dashboards we will now import.  One for the SUSE Manager server, the other for the client systems.
+
+The template json files in this project will need to be modified prior to being imported.
+
+Example: `sed -i 's/\<FQDN of monitoring server\>/zmsle15-1.susezoom.com/g' SUSE_Manager_Server_dashboard_template.json`
+
 Now from the left menu select `Dashboards` -> `Manage`
 Now select `Import`
-Now select `Upload .json File` and upload the `SUSE Manager Server 4-dashboard_template.json` available in this project.
+Now select `Upload .json File` and upload the `SUSE_Manager_Server_dashboard_template.json` available in this project.
 Click `Import`
 
 
