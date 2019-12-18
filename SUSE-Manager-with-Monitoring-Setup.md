@@ -14,7 +14,9 @@ In this project there is a sample salt state that can push the following files:
 * alertmanager.yml
 * alert-rules.yml
 * prometheus.yml
+
 These files are required in `/etc/prometheus/` 
+
 Edit prometheus.yml to fit your environment
 
 `systemctl enable --now prometheus`
