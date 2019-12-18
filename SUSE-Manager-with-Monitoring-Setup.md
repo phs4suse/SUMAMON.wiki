@@ -74,6 +74,13 @@ Now select `Import`
 Now select `Upload .json File` and upload the `SUSE_Manager_Server_dashboard_template.json` available in this project.
 Click `Import`
 
+The next page will have several options that need to be filled in:
+* Name - (will already be populated from the template json file)
+* Unique identifier (uid) - is optional
+* Prometheus - Select a Prometheus data source (drop down should have your datasource listed {the monitoring server})
+* job_name - (will be empty) Needs to match the SUSE Manager stanza`job_name` from prometheus.yml 
+
+Click `Import`
 
 
 
