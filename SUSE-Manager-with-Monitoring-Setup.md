@@ -23,7 +23,12 @@ The Prometheus interface should now be avialable at `http://FQDN-montioring-serv
 ### If you see an error for `http://FQDN:9800/metrics` being `DOWN` edit the following files.
 
 1. Missing setting in rhn.conf, which is required to have SUSE Manager exposing taskomatic internals in port 9800. 
-- Can be solved by adding `prometheus_monitoring_enabled = true` to /etc/rhn/rhn.conf 
+To fix the Taskomatic export: 
+
+Edit `/etc/rhn/rhn.conf` add the following 
+
+`# Added to enable exposing Taskomatic internals on port 9800, per Joao Cavalheiro  
+prometheus_monitoring_enabled = true `
  
 2. Missing JMX metrics. 
 
@@ -38,14 +43,8 @@ xremote.ssl=false -Dcom.sun.management.jmxremote.authenticate=false `
  
 The changes are the same except for the port number.  Taskomatic on port 3334, Tomcat on port 3333 
 
-To fix the Taskomatic export: 
-
-`/etc/rhn/rhn.conf` add the following 
-
-`# Added to enable exposing Taskomatic internals on port 9800, per Joao Cavalheiro  
-prometheus_monitoring_enabled = true `
-
-
+SUSE Manager/Uyuni Server must be restarted after these changes.
+`spacewalk-service restart`
 
 ## Grafana Setup
 `zypper in grafana`
