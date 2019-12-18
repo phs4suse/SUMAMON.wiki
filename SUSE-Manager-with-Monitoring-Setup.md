@@ -56,8 +56,11 @@ The Grafana interface should now be available at `http://FQDN-monitoring-server:
 
 At this point a new `Datasource` will need to be configured
 `http://FQDN:3000/datasources` - Select `Prometheus`
+
 Under `Settings`:
+
 `Name` set this to `FQDN of the monitoring server`
+
 `HTTP` -> `URL` set this to `http://FQDN:9090`
 
 Everything else can be left to the defaults.
@@ -66,10 +69,6 @@ Click `Save & Test` and cross your fingers ... two green boxes will pop up -- `D
 `Datasource updated`
 
 In this project are two dashboards we will now import.  One for the SUSE Manager server, the other for the client systems.
-
-The template json files in this project will need to be modified prior to being imported.
-
-Example: `sed -i 's/\<FQDN of monitoring server\>/zmsle15-1.susezoom.com/g' SUSE_Manager_Server_dashboard_template.json`
 
 Now from the left menu select `Dashboards` -> `Manage`
 Now select `Import`
