@@ -1,4 +1,7 @@
 # SUSE Manager Monitoring Setup and configuration 
+## SUSE Manager Setup
+Navigate to: `Admin>Manager Configuration>Monitoring` and click on `Enable Services`
+
 ## Prometheus Setup
 Parts of this are adapted from several sources and my own trial-and-error efforts.
 
@@ -27,7 +30,7 @@ Edit prometheus.yml to fit your environment
 `systemctl enable --now prometheus`
 
 The Prometheus interface should now be avialable at `http://FQDN-montioring-server:9090/targets`
-### If you see an error for `http://FQDN:9800/metrics` being `DOWN` edit the following files.
+### At this time you will see an error for `http://FQDN:9800/metrics` being `DOWN` edit the following files.
 
 1. Missing setting in rhn.conf, which is required to have SUSE Manager exposing taskomatic internals in port 9800. 
 To fix the Taskomatic export: 
