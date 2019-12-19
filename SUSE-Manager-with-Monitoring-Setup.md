@@ -113,7 +113,7 @@ The next page will have several options that need to be filled in:
 
 Click `Import`
 
-At this point you should have a working SUSE Manager dashboard.  
+At this point you should have a working SUSE Manager Client dashboard.  
 
 
 
