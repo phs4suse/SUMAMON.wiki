@@ -1,6 +1,6 @@
 # SUSE Manager Monitoring Setup and configuration 
 ## SUSE Manager Setup
-Navigate to: `Admin>Manager Configuration>Monitoring` and click on `Enable Services`
+Navigate to: `Admin > Manager Configuration > Monitoring` and click on `Enable Services`
 
 ## Prometheus Setup
 Parts of this are adapted from several sources and my own trial-and-error efforts.
