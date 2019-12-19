@@ -34,9 +34,8 @@ To fix the Taskomatic export:
 
 Edit `/etc/rhn/rhn.conf` add the following 
 
-`# Added to enable exposing Taskomatic internals on port 9800, per Joao Cavalheiro
-  
-prometheus_monitoring_enabled = true `
+`# Added to enable exposing Taskomatic internals on port 9800, per Joao Cavalheiro`
+`prometheus_monitoring_enabled = true`
  
 2. Missing JMX metrics. 
 
