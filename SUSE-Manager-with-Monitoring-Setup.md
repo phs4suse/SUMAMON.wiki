@@ -8,6 +8,7 @@ The monitoring server needs an updated package:
 
 `wget --no-check-certificate https://psuma.geeko.land/pub/golang-github-prometheus-prometheus-2.11.1-4.1.x86_64.rpm`
 OR 
+
 `curl -k https://psuma.geeko.land/pub/golang-github-prometheus-prometheus-2.11.1-4.1.x86_64.rpm -o golang-github-prometheus-prometheus-2.11.1-4.1.x86_64.rpm
 `
 
