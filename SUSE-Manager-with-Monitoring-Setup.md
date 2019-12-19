@@ -97,5 +97,23 @@ The next page will have several options that need to be filled in:
 
 Click `Import`
 
+At this point you should have a working SUSE Manager dashboard.  
+
+Now to add the client systems dashboard.
+Return to left menu select `Dashboards` -> `Manage`
+Now select `Import`
+Now select `Upload .json File` and upload the xxxxxxxxxxxxxxx available in this project.
+Click `Import`
+
+The next page will have several options that need to be filled in:
+* Name - (will already be populated from the template json file)
+* Unique identifier (uid) - is optional
+* Prometheus - Select a Prometheus data source (drop down should have your datasource listed {the monitoring server})
+
+
+Click `Import`
+
+At this point you should have a working SUSE Manager dashboard.  
+
 
 
