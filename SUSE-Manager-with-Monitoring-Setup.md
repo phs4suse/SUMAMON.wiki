@@ -65,6 +65,9 @@ SUSE Manager/Uyuni Server must be restarted after these changes.
 
 The Grafana interface should now be available at `http://FQDN-monitoring-server:3000`
 
+The initial login/password is: `admin/admin`
+Upon first login you will be prompted to change the password.
+
 At this point a new `Datasource` will need to be configured
 `http://FQDN:3000/datasources` - Select `Prometheus`
 
