@@ -34,12 +34,13 @@ To fix the Taskomatic export:
 
 Edit `/etc/rhn/rhn.conf` add the following 
 
-`# Added to enable exposing Taskomatic internals on port 9800, per Joao Cavalheiro  
+`# Added to enable exposing Taskomatic internals on port 9800, per Joao Cavalheiro
+  
 prometheus_monitoring_enabled = true `
  
 2. Missing JMX metrics. 
 
-`/etc/rhn/taskomatic` add the following (no line breaks): 
+`/etc/rhn/taskomatic.conf` add the following (no line breaks): 
 
 `JAVA_OPTS="-Dcom.sun.management.jmxremote.port=3334 -Dcom.sun.management.jmxremote.ssl=false -Dcom.sun.management.jmxremote.authenticate=false" `
   
