@@ -1,11 +1,14 @@
 # SUSE Manager Monitoring Setup and configuration 
+
+To start, read -- [Official Doc](https://documentation.suse.com/external-tree/en-us/suma/4.0/suse-manager/administration/monitoring.html)
+
 ## SUSE Manager Setup
 Navigate to: `Admin > Manager Configuration > Monitoring` and click on `Enable Services`
 
 ## Prometheus Setup
 Parts of this are adapted from several sources and my own trial-and-error efforts.
 
-To start, read -- [Official Doc](https://documentation.suse.com/external-tree/en-us/suma/4.0/suse-manager/administration/monitoring.html)
+
 
 The monitoring server needs an updated package: 
 
