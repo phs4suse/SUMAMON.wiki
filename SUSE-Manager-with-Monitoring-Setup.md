@@ -33,7 +33,7 @@ Edit prometheus.yml to fit your environment
 `systemctl enable --now prometheus`
 
 The Prometheus interface should now be avialable at `http://FQDN-montioring-server:9090/targets`
-### At this time you will see an error for `http://FQDN:9800/metrics` being `DOWN` edit the following files.
+### At this time you will see an error for `http://FQDN:9800/metrics` being `DOWN`, edit the following files.
 
 1. Missing setting in rhn.conf, which is required to have SUSE Manager exposing taskomatic internals in port 9800. 
 To fix the Taskomatic export: 
@@ -86,7 +86,7 @@ In this project are two dashboards we will now import.  One for the SUSE Manager
 
 Now from the left menu select `Dashboards` -> `Manage`
 Now select `Import`
-Now select `Upload .json File` and upload the `SUSE_Manager_Server_dashboard_template.json` available in this project.
+Now select `Upload .json File` and upload the `SUSE_Manager_Server_template.json` available in this project.
 Click `Import`
 
 The next page will have several options that need to be filled in:
@@ -102,7 +102,7 @@ At this point you should have a working SUSE Manager dashboard.
 Now to add the client systems dashboard.
 Return to left menu select `Dashboards` -> `Manage`
 Now select `Import`
-Now select `Upload .json File` and upload the xxxxxxxxxxxxxxx available in this project.
+Now select `Upload .json File` and upload the `SUSE_Manager_Client_Systems_template.json` available in this project.
 Click `Import`
 
 The next page will have several options that need to be filled in:
