@@ -85,8 +85,11 @@ Click `Save & Test` and cross your fingers ... two green boxes will pop up -- `D
 In this project are two dashboards we will now import.  One for the SUSE Manager server, the other for the client systems.
 
 Now from the left menu select `Dashboards > Manage`
-Now select `Import`
-Now select `Upload .json File` and upload the `SUSE_Manager_Server_template.json` available in this project.
+
+Select `Import`
+
+Select `Upload .json File` and upload the `SUSE_Manager_Server_template.json` available in this project.
+
 Click `Import`
 
 The next page will have several options that need to be filled in:
@@ -99,10 +102,13 @@ Click `Import`
 
 At this point you should have a working SUSE Manager dashboard.  
 
-Now to add the client systems dashboard.
+To add the client systems dashboard.
 Return to left menu select `Dashboards > Manage`
-Now select `Import`
-Now select `Upload .json File` and upload the `SUSE_Manager_Client_Systems_template.json` available in this project.
+
+Select `Import`
+
+Select `Upload .json File` and upload the `SUSE_Manager_Client_Systems_template.json` available in this project.
+
 Click `Import`
 
 The next page will have several options that need to be filled in:
